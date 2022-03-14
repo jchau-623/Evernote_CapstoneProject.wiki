@@ -10,7 +10,7 @@
 
 ## User Page
 - Users can utilize a scratch pad
-- Users can write a note
+- Users can see all recent notes
 - Users can view their notebooks
 - Users can view their notes
 - Users can logout
@@ -19,3 +19,9 @@
 - Home button redirects to user page and has access to creating a note and a scratch pad
 - Notebook button shows all notebooks, who created the notebook and when
 - Note button will show all notes and default create them in the "First Notebook"
+
+## Note Page
+- Users can view all notes, create, edit and delete notes
+
+## Notebook Page
+- Users can view all notebooks, create, edit, and delete notes
