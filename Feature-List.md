@@ -9,11 +9,13 @@
 - Logged in users can view their home page
 
 ## User Page
+- Users can utilize a scratch pad
+- Users can write a note
 - Users can view their notebooks
 - Users can view their notes
 - Users can logout
 
 ## Navigation Bar
-- Home button has access to creating a note and a scratch pad
+- Home button redirects to user page and has access to creating a note and a scratch pad
 - Notebook button shows all notebooks, who created the notebook and when
 - Note button will show all notes and default create them in the "First Notebook"
