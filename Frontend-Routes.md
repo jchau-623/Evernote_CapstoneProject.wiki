@@ -1,5 +1,3 @@
-# "/"
-
 # '/'
 - This page displays links to login and signup pages
 
