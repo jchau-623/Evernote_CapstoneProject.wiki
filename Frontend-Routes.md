@@ -15,12 +15,11 @@
 
 # "/:username"
 
-- This page displays the option to write a new note and a scratch pad
+- This page displays the option to view all recent notes and a scratch pad
     - GET /:username
-    - POST /note
 
 # "/notes"
--This page displays all notes and has the ability to update or delete them
+-This page displays all notes and has the ability to create, update or delete them
    - GET /note
    - PUT /note
    - DELETE /note
