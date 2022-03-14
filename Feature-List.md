@@ -1,11 +1,12 @@
 # Feature List
+
+## Landing Page
+- Splash page that has access to login and sign-up page 
+
 ## Account Login/Signup
 - Users can sign up, login, and log out
 - Users can use a demo login
 - Logged in users can view their home page
-
-## Landing Page
-- Beautiful page that has access to login and sign-up page 
 
 ## User Page
 - Users can view their notebooks
