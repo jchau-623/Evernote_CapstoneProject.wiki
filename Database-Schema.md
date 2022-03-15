@@ -15,7 +15,6 @@
 | :-----------     | :-------: | 
 | id               | integer   |
 | userId           | integer   |
-| noteId           | integer   |
 | name             | varchar   |
 | createdAt (bonus)| varchar   |
 
