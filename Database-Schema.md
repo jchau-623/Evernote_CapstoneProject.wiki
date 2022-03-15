@@ -16,7 +16,7 @@
 | id               | integer   |
 | userId           | integer   |
 | name             | varchar   |
-| createdAt (bonus)| varchar   |
+| updatedAt(bonus)| varchar   |
 
 ## Notes
 
@@ -27,4 +27,4 @@
 | userId           | integer    |
 | heading          | varchar    |
 | description      | varchar    |
-| createdAt (bonus)| varchar    |
+| updatedAt(bonus)| varchar    |
