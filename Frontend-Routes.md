@@ -1,6 +1,3 @@
-# '/'
-- This page displays links to login and signup pages
-
 # "/login"
 
 - This page displays the login form
@@ -13,9 +10,9 @@
     - GET /signup
     - POST /signup
 
-# "/:username"
+# "/"
 
-- This page displays the option to view all recent notes and a scratch pad
+- This page displays the option to view all recent notes and a scratch pad. This will also be the splash page and unauthorized users will be redirected to /login
     - GET /:username
 
 # "/notes"
