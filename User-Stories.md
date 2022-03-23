@@ -9,12 +9,12 @@
 
 ## User Page
 - Once logged in I want to be on the home page and have the ability to start writing a note and have access to a scratch pad
-- I want to be able to easily see all my notes or notebooks
+- I want to be able to easily see all my notes
 
 ## Notebook Page
-- I want to see all of my notebooks and have the option to create, update, and delete new ones
+- I want to see all of my notebooks and their notes and have the option to create, update, and delete new ones
 - When I delete a notebook I want to delete all the notes in that notebook too
 
 ## Note Page
-- I want to see all of my notes and and have the option to update and delete new ones
+- I want to see all of my notes and and have the option to add, update and delete them
 - When a random thought comes to mind, I want to write it down quickly without having to specify a notebook and my site will automatically put it into my default first notebook.
