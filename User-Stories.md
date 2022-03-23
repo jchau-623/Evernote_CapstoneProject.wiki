@@ -13,6 +13,8 @@
 
 ## Notebook Page
 - I want to see all of my notebooks and have the option to create, update, and delete new ones
+- When I delete a notebook I want to delete all the notes in that notebook too
 
 ## Note Page
 - I want to see all of my notes and and have the option to update and delete new ones
+- When a random thought comes to mind, I want to write it down quickly without having to specify a notebook and my site will automatically put it into my default first notebook.
