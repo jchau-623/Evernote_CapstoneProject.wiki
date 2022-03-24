@@ -25,3 +25,4 @@
 
 ## Notebook Page
 - Users can view all notebooks, create, edit, and delete notes
+- Users can add and delete notes in specific notebooks
