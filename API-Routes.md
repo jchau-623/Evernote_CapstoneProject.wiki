@@ -1,6 +1,6 @@
 # Notebooks
 
-## /api/notebooks [Get]
+## /api/notebooks [GET]
 Backend route to get all posts
 
 ## /api/notebooks [POST]
