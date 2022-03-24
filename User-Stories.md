@@ -14,6 +14,7 @@
 ## Notebook Page
 - I want to see all of my notebooks and their notes and have the option to create, update, and delete new ones
 - When I delete a notebook I want to delete all the notes in that notebook too
+- I want to be able to add, edit, and delete notes in specific notebooks here as well
 
 ## Note Page
 - I want to see all of my notes and and have the option to add, update and delete them
